@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    font-size: 27px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 27px;
+}
+
+#shapka_site {
+    margin: 0.5% auto;
+    padding: 0.8%;
+}
+
+.element {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center; 
+    list-style: none;
+}
+
+.button_nav {
+    color: #ffffff;
+    background-color: rgb(59, 59, 255);
+    border: solid rgb(0, 0, 164);
+    transform: scale(1.05);
+    list-style:none;
+    margin: 10px;
+    border-radius: 4px;
+    font-size: 25px;
+}
+
+.logo_site {
+    display: flex;
+    font-size: 50px;
+    justify-content: center;
+    color: white;
+    background: linear-gradient(180deg, rgb(45, 17, 255) 5%, rgb(108, 152, 255) 95%);
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: 3px solid black;
+    font-weight: 700;
+}
+
+#site_1 {
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+#Obo_mne {
+    font-weight: 800;
+    display: flex;
+    justify-content: space-around;
+}
+
+#img_1 {
+    border-radius: 25px;
+}
+
+#site_2 {
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+#Moi_naviki {
+    font-weight: 800;
+    display: flex;
+    justify-content: space-around;
+}
+
+#naviki {
+    display: flex;
+    gap: 35px;
+}
+
+#naviki_card {
+    background-color: linear-gradient(180deg, rgb(45, 17, 255) 5%, rgb(145, 178, 255) 95%);
+    background-color: rgb(59, 59, 255);
+    color: white;   
+    border-radius: 10px;    
+    border: 2px solid rgb(0, 0, 164);
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    flex: 1;
+    padding: 25px 20px;
+}
+
+#VK {
+    font-weight: 900;
+    background-color: rgb(68, 68, 255);
+    border-radius: 15px;
+    color:#ffffff;
+    margin: 2px;
+    justify-content: space-around;
+    text-align: center;
+    gap: 35px;
+    display: flex;
+    justify-content: space-around;  
+}
+
+#svyaz {
+    font-weight: 800;
+    display: flex;
+    justify-content: space-around;
+}
